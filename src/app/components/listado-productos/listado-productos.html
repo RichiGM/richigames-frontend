@@ -1,0 +1,40 @@
+@if (productos().length === 0) {
+  <div class="sin-resultados">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="40"
+      height="40"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <path d="m13.5 8.5-5 5" />
+      <path d="m8.5 8.5 5 5" />
+      <circle cx="11" cy="11" r="8" />
+      <path d="m21 21-4.3-4.3" />
+    </svg>
+    <p>No se encontraron productos.</p>
+  </div>
+}
+
+<div class="grid-productos">
+  @for (producto of productos(); track producto.idProducto) {
+    <article class="card-producto">
+      <div class="card-img">
+        <img [src]="producto.imagen" [alt]="producto.nombre" />
+        <span class="chip">{{ producto.nombreCategoria }}</span>
+      </div>
+      <div class="card-cuerpo">
+        <h3>{{ producto.nombre }}</h3>
+        <p class="descripcion">{{ producto.descripcion }}</p>
+        <div class="card-pie">
+          <span class="precio">{{ producto.precio | currency: 'MXN' }}</span>
+          <a [routerLink]="['/productos', producto.idProducto]" class="btn-ver">Ver más</a>
+        </div>
+      </div>
+    </article>
+  }
+</div>

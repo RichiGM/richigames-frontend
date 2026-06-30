@@ -1,0 +1,26 @@
+.contacto {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+.contacto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.contacto-item {
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-radius: 16px;
+  padding: 2rem 1rem;
+}
+.contacto-item span {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.8rem;
+}
+.contacto-item p {
+  color: var(--texto-suave);
+}

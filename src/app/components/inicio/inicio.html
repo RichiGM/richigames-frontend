@@ -1,0 +1,27 @@
+<section class="banner">
+  <div class="banner-contenido">
+    <p class="banner-eyebrow">NIVEL 1 · BIENVENIDO</p>
+    <h1>Tu próxima aventura empieza en <span>RichiGame's</span></h1>
+    <p class="banner-texto">
+      La tienda de videojuegos donde encuentras los mejores títulos de acción, aventura, RPG,
+      deportes y estrategia. Calidad, variedad y los mejores precios.
+    </p>
+    <a routerLink="/productos" class="btn-principal">Ver catálogo</a>
+  </div>
+</section>
+
+<section class="destacados">
+  <h2 class="titulo-seccion">Productos destacados</h2>
+  <div class="grid-destacados">
+    @for (p of destacados(); track p.idProducto) {
+      <article class="card-destacado">
+        <img [src]="p.imagen" [alt]="p.nombre" />
+        <div class="card-info">
+          <span class="chip">{{ p.nombreCategoria }}</span>
+          <h3>{{ p.nombre }}</h3>
+          <a [routerLink]="['/productos', p.idProducto]" class="link-ver">Ver detalle →</a>
+        </div>
+      </article>
+    }
+  </div>
+</section>

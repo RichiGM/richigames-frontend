@@ -1,0 +1,12 @@
+<section class="pagina-productos">
+  <h2 class="titulo-seccion">Catálogo de Videojuegos</h2>
+
+  <app-buscador
+    [categorias]="categorias()"
+    [categoriaActiva]="categoriaSeleccionada()"
+    (buscar)="onBuscar($event)"
+    (filtrarCategoria)="onFiltrarCategoria($event)"
+  />
+
+  <app-listado-productos [productos]="productosFiltrados()" />
+</section>

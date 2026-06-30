@@ -1,0 +1,57 @@
+.detalle {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+.volver {
+  color: var(--acento-2);
+  text-decoration: none;
+  font-weight: 600;
+}
+.detalle-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  margin-top: 1.5rem;
+  align-items: start;
+}
+.detalle-grid img {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid var(--linea);
+}
+.detalle-info h1 {
+  font-size: 2.2rem;
+  margin: 0.6rem 0;
+}
+.detalle-desc {
+  color: var(--texto-suave);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+.detalle-precio {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--acento);
+  margin-bottom: 1.5rem;
+}
+.btn-comprar {
+  background: var(--acento);
+  color: #160f1f;
+  border: none;
+  font-weight: 700;
+  padding: 0.85rem 2rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.cargando {
+  text-align: center;
+  padding: 4rem;
+  color: var(--texto-suave);
+}
+@media (max-width: 720px) {
+  .detalle-grid {
+    grid-template-columns: 1fr;
+  }
+}

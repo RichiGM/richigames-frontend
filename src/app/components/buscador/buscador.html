@@ -1,0 +1,33 @@
+<div class="buscador">
+  <div class="caja-busqueda">
+    <span class="icono">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="11" cy="11" r="8" />
+        <path d="m21 21-4.3-4.3" />
+      </svg>
+    </span>
+    <input type="text" placeholder="Buscar videojuego por nombre..." (input)="onInput($event)" />
+  </div>
+
+  <div class="categorias">
+    <button [class.activo]="categoriaActiva() === 0" (click)="seleccionar(0)">Todas</button>
+    @for (cat of categorias(); track cat.idCategoria) {
+      <button
+        [class.activo]="categoriaActiva() === cat.idCategoria"
+        (click)="seleccionar(cat.idCategoria)"
+      >
+        {{ cat.nombre }}
+      </button>
+    }
+  </div>
+</div>

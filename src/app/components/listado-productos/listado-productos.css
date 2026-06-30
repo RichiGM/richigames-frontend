@@ -1,0 +1,83 @@
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+.card-producto {
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.card-producto:hover {
+  transform: translateY(-5px);
+  border-color: var(--acento);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+.card-img {
+  position: relative;
+}
+.card-img img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+.chip {
+  position: absolute;
+  top: 0.8rem;
+  left: 0.8rem;
+  background: rgba(20, 17, 43, 0.85);
+  color: var(--acento-2);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+}
+.card-cuerpo {
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.card-cuerpo h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.1rem;
+}
+.descripcion {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  flex: 1;
+  margin-bottom: 1rem;
+}
+.card-pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.precio {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--texto);
+}
+.btn-ver {
+  background: var(--acento);
+  color: #160f1f;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+.sin-resultados {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}

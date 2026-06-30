@@ -1,0 +1,17 @@
+@if (producto(); as p) {
+  <section class="detalle">
+    <a routerLink="/productos" class="volver">← Volver al catálogo</a>
+    <div class="detalle-grid">
+      <img [src]="p.imagen" [alt]="p.nombre" />
+      <div class="detalle-info">
+        <span class="chip">{{ p.nombreCategoria }}</span>
+        <h1>{{ p.nombre }}</h1>
+        <p class="detalle-desc">{{ p.descripcion }}</p>
+        <p class="detalle-precio">{{ p.precio | currency: 'MXN' }}</p>
+        <button class="btn-comprar">Agregar al carrito</button>
+      </div>
+    </div>
+  </section>
+} @else {
+  <p class="cargando">Cargando producto...</p>
+}

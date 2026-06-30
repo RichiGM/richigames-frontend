@@ -1,0 +1,22 @@
+.footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: var(--superficie);
+  border-top: 1px solid var(--linea);
+  color: var(--texto-suave);
+  margin-top: 3rem;
+}
+.footer-marca {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.9rem;
+  color: var(--texto);
+  margin-bottom: 0.5rem;
+}
+.footer-marca span {
+  color: var(--acento);
+}
+.footer-copy {
+  font-size: 0.8rem;
+  opacity: 0.6;
+  margin-top: 0.5rem;
+}

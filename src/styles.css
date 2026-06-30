@@ -1,1 +1,42 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --fondo: #14112b;
+  --superficie: #1f1a3d;
+  --linea: #322c5c;
+  --texto: #f4f1ff;
+  --texto-suave: #a59fc9;
+  --acento: #ff5d73;
+  --acento-2: #4fd1c5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+.titulo-seccion {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800;
+}
+.titulo-seccion {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+img {
+  display: block;
+}
+a {
+  color: inherit;
+}

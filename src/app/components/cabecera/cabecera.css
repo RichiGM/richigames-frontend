@@ -1,0 +1,61 @@
+.cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: rgba(20, 17, 43, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--linea);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+}
+.logo-icono {
+  color: var(--acento);
+  display: flex;
+  align-items: center;
+}
+.logo-texto {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.95rem;
+  color: var(--texto);
+  letter-spacing: 1px;
+}
+.logo-acento {
+  color: var(--acento);
+}
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+.nav a {
+  color: var(--texto-suave);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.3rem 0;
+  border-bottom: 2px solid transparent;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+.nav a:hover {
+  color: var(--texto);
+}
+.nav a.activo {
+  color: var(--acento);
+  border-bottom-color: var(--acento);
+}
+@media (max-width: 600px) {
+  .cabecera {
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1rem;
+  }
+}
